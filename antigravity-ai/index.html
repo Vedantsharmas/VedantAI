@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AntiGravity AI | Finance Voice Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <meta name="description" content="Production-quality multilingual speech-to-speech Finance AI Assistant.">
+</head>
+<body>
+    <div id="app">
+        <!-- Language Selector -->
+        <div class="lang-selector-container">
+            <select id="lang-selector" class="lang-selector">
+                <option value="en-IN">English (India)</option>
+                <option value="en-US">English (US)</option>
+                <option value="hi-IN">Hindi (हिन्दी)</option>
+                <option value="gu-IN">Gujarati (ગુજરાતી)</option>
+                <option value="bn-IN">Bengali (বাংলা)</option>
+                <option value="es-ES">Spanish (Español)</option>
+                <option value="fr-FR">French (Français)</option>
+                <option value="de-DE">German (Deutsch)</option>
+                <option value="it-IT">Italian (Italiano)</option>
+                <option value="pt-PT">Portuguese (Português)</option>
+                <option value="ru-RU">Russian (Русский)</option>
+                <option value="zh-CN">Chinese (中文)</option>
+                <option value="ja-JP">Japanese (日本語)</option>
+                <option value="ko-KR">Korean (한국어)</option>
+                <option value="ar-SA">Arabic (العربية)</option>
+                <option value="tr-TR">Turkish (Türkçe)</option>
+            </select>
+        </div>
+
+        <!-- Main Interactive Orb -->
+        <div class="orb-container">
+            <div id="orb" class="orb idle">
+                <div class="glow"></div>
+                <div class="particles"></div>
+            </div>
+            <!-- Waveform visualizer -->
+            <div id="visualizer" class="visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+
+        <!-- Hidden overlay to capture first click for AudioContext if needed -->
+        <div id="start-overlay" class="overlay">
+            <div class="start-prompt">Click anywhere to activate AntiGravity AI</div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
